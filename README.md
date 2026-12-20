@@ -23,7 +23,7 @@ Rəqəmsal Texnologiyalar və Proqramlaşdırma · Payız 2026 · Müəllim: Dr 
 |---|---|
 | `qrup1_xercler.csv` | Orijinal verilən (dəyişdirilmir) |
 | `qrup1_budce_analizi.ipynb` | Notebook: kod, izah və nəticələr |
-| `Qrup1_Hesabat.pdf` | Hesabat (21 səhifə): 1 səhifəlik mətn, kod, nəticələr və kod izahları |
+| `Qrup1_Hesabat.pdf` | Hesabat (21 səhifə): qısa xülasə, kod, nəticələr və kod izahları |
 | `outputs/qrup1_xercler_temiz.csv` | Təmizlənmiş verilən |
 | `outputs/qrup1_hesabat.xlsx` | Excel hesabatı (3 vərəq): Təmiz məlumat, Kateqoriya xülasəsi, Aylıq xərc |
 | `outputs/q1_kateqoriya.png` … `q6_model.png` | 6 qrafik |

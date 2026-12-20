@@ -11,11 +11,11 @@ Rəqəmsal Texnologiyalar və Proqramlaşdırma · Payız 2026 · Müəllim: Dr 
 
 | Üzv | Hissə | GitHub |
 |---|---|---|
-| Vurğun Xasiyev (lider) | 1. İdxal və yoxlama, 6. Excel hesabatı | _əlavə olunacaq_ |
-| Polad Hacıyev | 2. Təmizləmə | _əlavə olunacaq_ |
-| Elmir Osmanlı | 3. Təhlil (kateqoriya, ay, həftə içi / həftə sonu) | _əlavə olunacaq_ |
-| Hidayət Mahmudova | 3c. limit_yoxla funksiyası, 4. Qrafiklər | _əlavə olunacaq_ |
-| Nurgün Həsənli | 5. Model | _əlavə olunacaq_ |
+| Vurğun Xasiyev (lider) | Giriş, 5. Model, 6. Excel hesabatı və yekun | _əlavə olunacaq_ |
+| Polad Hacıyev | 1. İdxal və yoxlama, 2. Təmizləmə | _əlavə olunacaq_ |
+| Nurgün Həsənli | 3. Təhlil (kateqoriya, ay, həftə içi / həftə sonu) | _əlavə olunacaq_ |
+| Elmir Osmanlı | 3c. limit_yoxla funksiyası | _əlavə olunacaq_ |
+| Hidayət Mahmudov | 4. Qrafiklər (Qrafik 1–6) | _əlavə olunacaq_ |
 
 ## Fayllar
 
@@ -25,7 +25,7 @@ Rəqəmsal Texnologiyalar və Proqramlaşdırma · Payız 2026 · Müəllim: Dr 
 | `qrup1_budce_analizi.ipynb` | Notebook: kod, izah və nəticələr |
 | `Qrup1_Hesabat.pdf` | Hesabat (21 səhifə): 1 səhifəlik mətn, kod, nəticələr və kod izahları |
 | `outputs/qrup1_xercler_temiz.csv` | Təmizlənmiş verilən |
-| `outputs/qrup1_hesabat.xlsx` | Excel hesabatı (6 vərəq): Təmiz məlumat, Kateqoriya xülasəsi, Aylıq xərc, Aylıq cəm, Limit yoxlaması, Model |
+| `outputs/qrup1_hesabat.xlsx` | Excel hesabatı (3 vərəq): Təmiz məlumat, Kateqoriya xülasəsi, Aylıq xərc |
 | `outputs/q1_kateqoriya.png` … `q6_model.png` | 6 qrafik |
 | `requirements.txt` | Lazım olan kitabxanalar |
 

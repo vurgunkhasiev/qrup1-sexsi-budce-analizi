@@ -11,10 +11,10 @@ Rəqəmsal Texnologiyalar və Proqramlaşdırma · Payız 2026 · Müəllim: Dr 
 
 | Üzv | Hissə | GitHub |
 |---|---|---|
-| Vurğun Xasiyev (lider) | Giriş, 5. Model, 6. Excel hesabatı və yekun | _əlavə olunacaq_ |
-| Polad Hacıyev | 1. İdxal və yoxlama, 2. Təmizləmə | _əlavə olunacaq_ |
-| Nurgün Həsənli | 3. Təhlil (kateqoriya, ay, həftə içi / həftə sonu) | _əlavə olunacaq_ |
-| Elmir Osmanlı | 3c. limit_yoxla funksiyası | _əlavə olunacaq_ |
+| Vurğun Xasiyev (lider) | Giriş, 5. Model, 6. Excel hesabatı və yekun | [@vurgunkhasiev](https://github.com/vurgunkhasiev) |
+| Polad Hacıyev | 1. İdxal və yoxlama, 2. Təmizləmə | [@haciyevpolad373](https://github.com/haciyevpolad373) |
+| Nurgün Həsənli | 3. Təhlil (kateqoriya, ay, həftə içi / həftə sonu) | [@nurgunhsn](https://github.com/nurgunhsn) |
+| Elmir Osmanlı | 3c. limit_yoxla funksiyası | [@elmirosmanli2009-hash](https://github.com/elmirosmanli2009-hash) |
 | Hidayət Mahmudov | 4. Qrafiklər (Qrafik 1–6) | _əlavə olunacaq_ |
 
 ## Fayllar

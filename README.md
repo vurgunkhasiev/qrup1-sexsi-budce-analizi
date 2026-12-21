@@ -15,7 +15,7 @@ Rəqəmsal Texnologiyalar və Proqramlaşdırma · Payız 2026 · Müəllim: Dr 
 | Polad Hacıyev | 1. İdxal və yoxlama, 2. Təmizləmə | [@haciyevpolad373](https://github.com/haciyevpolad373) |
 | Nurgün Həsənli | 3. Təhlil (kateqoriya, ay, həftə içi / həftə sonu) | [@nurgunhsn](https://github.com/nurgunhsn) |
 | Elmir Osmanlı | 3c. limit_yoxla funksiyası | [@elmirosmanli2009-hash](https://github.com/elmirosmanli2009-hash) |
-| Hidayət Mahmudov | 4. Qrafiklər (Qrafik 1–6) | _əlavə olunacaq_ |
+| Hidayət Mahmudov | 4. Qrafiklər (Qrafik 1–6) | [@Hidayet790](https://github.com/Hidayet790) |
 
 ## Fayllar
 
